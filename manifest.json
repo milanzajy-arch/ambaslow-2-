@@ -1,0 +1,8 @@
+{
+  "type": "preload-native",
+  "name": "Kecepatan",
+  "author": "milan",
+  "version": "1.0.0",
+  "entry": "libkecepatan.so",
+  "minecraft_versions": []
+}
